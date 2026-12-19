@@ -46,51 +46,49 @@ I'm a Full Stack Developer trained at GoIT, passionate about building modern, re
 
 <table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/ebruhz/travel-trucks">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/ebruhz/money-guard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/ebruhz/slimmoms">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/goit-js-project-june-2026/goit-js-project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/ebruhz/learnlingo">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center">
 
 <a href="https://github.com/ebruhz/nodejs-hw-mongodb">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
 </a>
 
 </td>
