@@ -48,8 +48,8 @@ I'm a Full Stack Developer trained at GoIT, passionate about building modern, re
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true" alt="Money Guard"/>
 </a>
 
-<a href="https://github.com/ebruhz/slim-moms">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slim-moms&theme=tokyonight&hide_border=true" alt="SlimMoms"/>
+<a href="https://github.com/ebruhz/slimmoms">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true" alt="SlimMoms"/>
 </a>
 
 <a href="https://github.com/ebruhz/nodejs-hw-mongodb">
