@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:171B35,50:493B76,100:267C91&text=EBRU%20HIZLI&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=60" />
@@ -151,4 +151,3 @@ Open to learning opportunities, collaboration and new challenges.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:267C91,50:493B76,100:171B35&section=footer" />
 
 </div>
-```
