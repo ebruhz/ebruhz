@@ -1,11 +1,10 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:171B35,50:493B76,100:267C91&text=EBRU%20HIZLI&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:171B35,50:493B76,100:267C91&text=EBRU%20HIZLI&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=JUNIOR%20FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=60" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=AFA1FF&center=true&vCenter=true&width=650&lines=Junior+Full+Stack+Developer;React+%7C+JavaScript+%7C+Node.js;Creating+Responsive+Web+Experiences;Always+Learning+%26+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=AFA1FF&center=true&vCenter=true&width=650&lines=Junior+Full+Stack+Developer;React+%7C+JavaScript+%7C+Node.js;Building+Responsive+Web+Applications;Always+Learning+%26+Improving" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -26,22 +25,24 @@
 <div align="center">
 
 <p>
-  Junior Full Stack Developer trained at GoIT, with hands-on experience
-  building responsive web applications using React, JavaScript and Node.js.
+Junior Full Stack Developer and GoIT Full Stack Developer graduate.
+I build responsive web applications using React, JavaScript and modern web technologies.
 </p>
+
 <p>
-  Experienced in working with REST APIs, Redux Toolkit, Express.js and MongoDB.
-  Passionate about writing clean code, solving problems and continuously improving.
+I have hands-on experience with Redux Toolkit, REST APIs, Node.js, Express.js and MongoDB.
+I enjoy solving problems, writing clean code and continuously developing my skills.
 </p>
+
 </div>
 
 <br/>
 
 <div align="center">
 
-| EDUCATION | FOCUS | MINDSET |
+| EDUCATION | TECHNICAL FOCUS | CAREER GOAL |
 |:---:|:---:|:---:|
-| GoIT Full Stack | Frontend Development | Continuous Learning |
+| GoIT Full Stack Graduate | React & Node.js | Junior Developer |
 
 </div>
 
@@ -138,7 +139,7 @@
 
 <div align="center">
 
-Open to learning opportunities, collaboration and new challenges.
+Open to junior developer opportunities, collaboration and continuous learning.
 
 <br/><br/>
 
