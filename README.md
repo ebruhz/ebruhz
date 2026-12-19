@@ -36,48 +36,33 @@ I'm a Full Stack Developer trained at GoIT, passionate about building modern, re
 
 </div>
 
-## Featured Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
+
 <a href="https://github.com/ebruhz/travel-trucks">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true" width="400" alt="TravelTrucks"/>
+</a><a href="https://github.com/ebruhz/money-guard">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true" width="400" alt="Money Guard"/>
 </a>
-</td>
-<td width="50%">
-<a href="https://github.com/ebruhz/money-guard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true" width="100%" />
-</a>
-</td>
-</tr>
 
-<tr>
-<td width="50%">
+<br/>
+
 <a href="https://github.com/ebruhz/slimmoms">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true" width="400" alt="SlimMoms"/>
+</a><a href="https://github.com/goit-js-project-june-2026/goit-js-project">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true" width="400" alt="Cinemania"/>
 </a>
-</td>
-<td width="50%">
-<a href="https://github.com/goit-js-project-june-2026/goit-js-project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true" width="100%" />
-</a>
-</td>
-</tr>
 
-<tr>
-<td width="50%">
+<br/>
+
 <a href="https://github.com/ebruhz/learnlingo">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true" width="400" alt="LearnLingo"/>
+</a><a href="https://github.com/ebruhz/nodejs-hw-mongodb">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true" width="400" alt="Node.js MongoDB"/>
 </a>
-</td>
-<td width="50%">
-<a href="https://github.com/ebruhz/nodejs-hw-mongodb">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true" width="100%" />
-</a>
-</td>
-</tr>
-</table>
+
+</div>
 
 ## GitHub Statistics
 
