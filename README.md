@@ -1,130 +1,163 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=200&section=header&text=Ebru%20Hızlı&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:171B35,50:493B76,100:267C91&text=EBRU%20HIZLI&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:171B35,50:493B76,100:267C91\&text=EBRU%20HIZLI\&fontSize=58\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=FULL%20STACK%20DEVELOPER\&descSize=16\&descAlignY=60)"/>
 
-<h3>Junior Full Stack Developer</h3>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Frontend+Developer;React+%7C+JavaScript+%7C+Node.js;Building+Responsive+Web+Applications" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=AFA1FF&center=true&vCenter=true&width=650&lines=Junior+Full+Stack+Developer;React+%7C+JavaScript+%7C+Node.js;Creating+Responsive+Web+Experiences;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=1000\&color=AFA1FF\&center=true\&vCenter=true\&width=650\&lines=Junior+Full+Stack+Developer;React+%7C+JavaScript+%7C+Node.js;Creating+Responsive+Web+Experiences;Always+Learning+%26+Building)" alt="Typing SVG"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://www.linkedin.com/in/ebru-h%C4%B1zl%C4%B1/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B7BC8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/ebruhz">
-<img src="https://img.shields.io/badge/GitHub-Profile-24243A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\<a href="[https://www.linkedin.com/in/ebru-h%C4%B1zl%C4%B1/](https://www.linkedin.com/in/ebru-h%C4%B1zl%C4%B1/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-6D65A8?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-6D65A8?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/ebruhz](https://github.com/ebruhz)">
+\<img src="[https://img.shields.io/badge/GITHUB-Follow-252A41?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-252A41?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-</div>
-
----
-
-## About Me
-
-I'm a Full Stack Developer trained at GoIT, passionate about building modern, responsive and user-friendly web applications.
-
-- 🎓 Full Stack Developer Training – GoIT
-- 💻 Focused on Frontend Development
-- 🌱 Continuously learning and improving my skills
-- 🚀 Interested in React, JavaScript and modern web technologies
+\</div>
 
 ---
 
-## Tech Stack
+\<h2 align="center">✦ ABOUT ME ✦\</h2>
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,react,redux,nodejs,express,mongodb,git,github,vite,figma,vscode&perline=7" alt="Tech Stack"/>
+I'm a Full Stack Developer trained at GoIT, focused on building modern, responsive and user-friendly web applications.
 
-</div>
+I enjoy learning new technologies, solving problems and turning ideas into functional digital experiences.
 
----
+\</div>
 
-## 🚀 Featured Projects
+\<br/>
 
-<div align="center">
+\<div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
+|   🎓 EDUCATION  |       💻 FOCUS       |      🌱 MINDSET     |
+| :-------------: | :------------------: | :-----------------: |
+| GoIT Full Stack | Frontend Development | Continuous Learning |
 
-<a href="https://github.com/ebruhz/travel-trucks">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/ebruhz/money-guard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/ebruhz/slimmoms">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/goit-js-project-june-2026/goit-js-project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/ebruhz/learnlingo">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/ebruhz/nodejs-hw-mongodb">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true&description_lines_count=2" width="100%" />
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
+\</div>
 
 ---
 
-## 📊 GitHub Statistics
+\<h2 align="center">✦ TECHNOLOGIES ✦\</h2>
 
-<div align="center">
+\<h3 align="center">Frontend Development\</h3>
 
-<a href="https://github.com/ebruhz">
-<img src="https://github-readme-stats.vercel.app/api?username=ebruhz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub Stats"/>
-</a><a href="https://github.com/ebruhz">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebruhz&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages"/>
-</a>
+\<div align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,sass,js,react,redux,vite&theme=dark](https://skillicons.dev/icons?i=html,css,sass,js,react,redux,vite\&theme=dark)"/> \</div>
 
-<br/><br/>
+\<h3 align="center">Backend Development\</h3>
 
-<img src="https://streak-stats.demolab.com?user=ebruhz&theme=tokyonight&hide_border=true" width="85%" alt="GitHub Streak"/>
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb\&theme=dark)"/>
+\</div>
 
-</div>
+\<h3 align="center">Tools & Workflow\</h3>
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,figma,vscode\&theme=dark)"/>
+\</div>
 
 ---
 
-<div align="center">
+\<h2 align="center">✦ SELECTED PROJECTS ✦\</h2>
 
-### Thanks for visiting my profile!
+\<p align="center">A selection of my development projects and practical work.\</p>
 
-<img src="https://komarev.com/ghpvc/?username=ebruhz&color=8B7BC8&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
+\<div align="center">
 
-<br/><br/>
+\<table>
+\<tr>
+\<td width="50%" align="center" valign="middle">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=100&section=footer" width="100%" />
+\<a href="[https://github.com/ebruhz/travel-trucks](https://github.com/ebruhz/travel-trucks)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=travel-trucks&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ebruhz\&repo=travel-trucks\&theme=tokyonight\&hide_border=true)" width="100%" alt="TravelTrucks"/>
+\</a>
 
-</div>
+\</td>
+\<td width="50%" align="center" valign="middle">
+
+\<a href="[https://github.com/ebruhz/money-guard](https://github.com/ebruhz/money-guard)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=money-guard&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ebruhz\&repo=money-guard\&theme=tokyonight\&hide_border=true)" width="100%" alt="Money Guard"/>
+\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center" valign="middle">
+
+\<a href="[https://github.com/ebruhz/slimmoms](https://github.com/ebruhz/slimmoms)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ebruhz\&repo=slimmoms\&theme=tokyonight\&hide_border=true)" width="100%" alt="SlimMoms"/>
+\</a>
+
+\</td>
+\<td width="50%" align="center" valign="middle">
+
+\<a href="[https://github.com/goit-js-project-june-2026/goit-js-project](https://github.com/goit-js-project-june-2026/goit-js-project)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026\&repo=goit-js-project\&theme=tokyonight\&hide_border=true)" width="100%" alt="Cinemania"/>
+\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center" valign="middle">
+
+\<a href="[https://github.com/ebruhz/learnlingo](https://github.com/ebruhz/learnlingo)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=learnlingo&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ebruhz\&repo=learnlingo\&theme=tokyonight\&hide_border=true)" width="100%" alt="LearnLingo"/>
+\</a>
+
+\</td>
+\<td width="50%" align="center" valign="middle">
+
+\<a href="[https://github.com/ebruhz/nodejs-hw-mongodb](https://github.com/ebruhz/nodejs-hw-mongodb)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ebruhz\&repo=nodejs-hw-mongodb\&theme=tokyonight\&hide_border=true)" width="100%" alt="Node.js MongoDB"/>
+\</a>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+---
+
+\<h2 align="center">✦ GITHUB ANALYTICS ✦\</h2>
+
+\<div align="center">
+
+\<a href="[https://github.com/ebruhz](https://github.com/ebruhz)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ebruhz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ebruhz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
+\</a>\<a href="[https://github.com/ebruhz](https://github.com/ebruhz)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ebruhz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ebruhz\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img width="85%" src="[https://streak-stats.demolab.com?user=ebruhz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ebruhz\&theme=tokyonight\&hide_border=true)" alt="Contribution Streak"/>
+
+\</div>
+
+---
+
+\<h2 align="center">✦ LET'S CONNECT ✦\</h2>
+
+\<div align="center">
+
+I'm always open to learning opportunities, collaboration and new challenges.
+
+\<br/>
+
+\<a href="[https://www.linkedin.com/in/ebru-h%C4%B1zl%C4%B1/](https://www.linkedin.com/in/ebru-h%C4%B1zl%C4%B1/)">
+\<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_CONNECT-LinkedIn-6D65A8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=ebruhz&style=for-the-badge&color=493B76&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=ebruhz\&style=for-the-badge\&color=493B76\&label=PROFILE+VIEWS)"/>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:267C91,50:493B76,100:171B35&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:267C91,50:493B76,100:171B35\&section=footer)"/>
+
+\</div>
