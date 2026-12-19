@@ -52,6 +52,10 @@ I'm a Full Stack Developer trained at GoIT, passionate about building modern, re
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=slimmoms&theme=tokyonight&hide_border=true" alt="SlimMoms"/>
 </a>
 
+<a href="https://github.com/goit-js-project-june-2026/goit-js-project">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=goit-js-project-june-2026&repo=goit-js-project&theme=tokyonight&hide_border=true" alt="Cinemania"/>
+</a>
+
 <a href="https://github.com/ebruhz/nodejs-hw-mongodb">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=ebruhz&repo=nodejs-hw-mongodb&theme=tokyonight&hide_border=true" alt="Node.js MongoDB"/>
 </a>
