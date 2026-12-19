@@ -25,10 +25,14 @@
 
 <div align="center">
 
-Full Stack Developer trained at GoIT, focused on building modern, responsive and user-friendly web applications.
-
-I enjoy learning new technologies, solving problems and turning ideas into functional digital experiences.
-
+<p>
+  Junior Full Stack Developer trained at GoIT, with hands-on experience
+  building responsive web applications using React, JavaScript and Node.js.
+</p>
+<p>
+  Experienced in working with REST APIs, Redux Toolkit, Express.js and MongoDB.
+  Passionate about writing clean code, solving problems and continuously improving.
+</p>
 </div>
 
 <br/>
